@@ -984,15 +984,15 @@
         const checkOutText = (rec && rec.checkOut) || '-';
 
         if (type === 'absent') {
-          return 'Halo Ayah/Bunda 😊\n\nIzin mengingatkan, Ananda *' + student.name + '* belum tercatat hadir' + locationText + ' ' + whenText + ' (' + dateStr + ').\n\nMohon bantuan Ayah/Bunda untuk mengingatkan Ananda agar hadir tepat waktu.\n\nTerima kasih atas perhatian dan kerja samanya 🙏\n\n*' + CONFIG.roleName + '*';
+          return 'Halo Ayah/Bunda 😊\n\nIzin mengingatkan, Ananda *' + student.name + '* belum tercatat hadir di Ruangguru-Sudiang' + locationText + ' ' + whenText + ' (' + dateStr + ').\n\nMohon bantuan Ayah/Bunda untuk mengingatkan Ananda agar hadir tepat waktu.\n\nTerima kasih atas perhatian dan kerja samanya 🙏\n\n*' + CONFIG.roleName + '*';
         }
         if (type === 'not-present') {
-          return 'Halo Ayah/Bunda 😊\n\nKami informasikan bahwa Ananda *' + student.name + '* tidak hadir belajar' + locationText + ' ' + whenText + ' (' + dateStr + ').\n\nSemoga Ananda dalam keadaan baik. Jika ada kendala atau hal yang perlu kami ketahui, Ayah/Bunda dapat menginformasikannya kepada kami.\n\nTerima kasih, Ayah/Bunda 🙏\n\n*' + CONFIG.roleName + '*';
+          return 'Halo Ayah/Bunda 😊\n\nKami informasikan bahwa Ananda *' + student.name + '* tidak hadir belajar di Ruangguru-Sudiang' + locationText + ' ' + whenText + ' (' + dateStr + ').\n\nSemoga Ananda dalam keadaan baik. Jika ada kendala atau hal yang perlu kami ketahui, Ayah/Bunda dapat menginformasikannya kepada kami.\n\nTerima kasih, Ayah/Bunda 🙏\n\n*' + CONFIG.roleName + '*';
         }
         if (type === 'departure') {
-          return 'Halo Ayah/Bunda 😊\n\nKami informasikan bahwa *' + student.name + '* telah selesai mengikuti pembelajaran' + locationText + '.\n\n📅 *Tanggal:* ' + dateStr + '\n🕐 *Jam Datang:* ' + checkInText + ' ' + CONFIG.tzLabel + '\n🕐 *Jam Pulang:* ' + checkOutText + ' ' + CONFIG.tzLabel + '\n\nTerima kasih atas dukungan Ayah/Bunda. 🙏\n\n*' + CONFIG.roleName + '*';
+          return 'Halo Ayah/Bunda 😊\n\nKami informasikan bahwa *' + student.name + '* telah selesai mengikuti pembelajaran di Ruangguru-Sudiang' + locationText + '.\n\n📅 *Tanggal:* ' + dateStr + '\n🕐 *Jam Datang:* ' + checkInText + ' ' + CONFIG.tzLabel + '\n🕐 *Jam Pulang:* ' + checkOutText + ' ' + CONFIG.tzLabel + '\n\nTerima kasih atas dukungan Ayah/Bunda. 🙏\n\n*' + CONFIG.roleName + '*';
         }
-        return 'Halo Ayah/Bunda 😊\n\nKami informasikan bahwa *' + student.name + '* sudah hadir' + locationText + '.\n\n📅 *Tanggal:* ' + dateStr + '\n🕐 *Jam Datang:* ' + checkInText + ' ' + CONFIG.tzLabel + '\n\nSemoga pembelajaran berjalan lancar hari ini. 🙏\n\n*' + CONFIG.roleName + '*';
+        return 'Halo Ayah/Bunda 😊\n\nKami informasikan bahwa *' + student.name + '* sudah hadir di Ruangguru-Sudiang' + locationText + '.\n\n📅 *Tanggal:* ' + dateStr + '\n🕐 *Jam Datang:* ' + checkInText + ' ' + CONFIG.tzLabel + '\n\nSemoga pembelajaran berjalan lancar hari ini. 🙏\n\n*' + CONFIG.roleName + '*';
       }
 
       async function loadBundle(fresh) {
